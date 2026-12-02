@@ -249,7 +249,7 @@ RUN export GOOS="$TARGETOS" GOARCH="$TARGETARCH" GOARM="${TARGETVARIANT#v}" && \
     sh extensions/scripts/pack-release.sh /tmp/fractal-bundle "$BINARY" /opt/modules/fractal
 
 # Digest-pinned: see the note on the app-builder stage.
-FROM debian:trixie-slim@sha256:3a39a0592364683e6bab97937b72cad5a8fa6dcbbee90edb3bb48c7f8e94f258
+FROM debian:trixie-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0
 
 # Fixed uid/gid rather than whatever useradd hands out next. The runtime writes
 # into /data, /files and /storage, and an operator who bind-mounts a host

@@ -85,7 +85,7 @@ RUN cd packages/fractal && \
     while IFS= read -r file; do sha256sum "$file"; done > checksums.txt
 
 # Digest-pinned: a floating tag means two builds of the same commit can differ.
-FROM debian:trixie-slim@sha256:3a39a0592364683e6bab97937b72cad5a8fa6dcbbee90edb3bb48c7f8e94f258
+FROM debian:trixie-slim@sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0
 
 ARG APP_UID=10001
 ARG APP_GID=10001
